@@ -13,15 +13,16 @@
 
 <span class="tape">Privacy</span>
 <h1>Privacy policy</h1>
-<p class="meta">Effective 6 December 2026</p>
+<p class="meta">Effective 8 December 2026</p>
 
-<p>Scorebell is a boxing training app for iPhone, published by Valentyn Bratkevych, an individual developer ("I", "me"). This policy explains what the app does with your information. The short version: <strong>your training data stays on your iPhone.</strong> There are no accounts, no Scorebell servers, no analytics, no ads and no tracking.</p>
+<p>Scorebell is a boxing training app for iPhone, published by Valentyn Bratkevych, an individual developer ("I", "me"). This policy explains what the app does with your information. The short version: <strong>your training data stays on your iPhone.</strong> There are no accounts, no Scorebell servers, no ads and no tracking. The app sends anonymous usage analytics so I can see which parts of it work and which don't; your camera, voice, body measurements, food and runs are never part of them.</p>
 
 <h2 id="summary">What leaves your iPhone</h2>
-<p>Only two things, both needed for a feature to work:</p>
+<p>Three things:</p>
 <ul>
 <li><strong>Barcode numbers</strong>, when you scan a food barcode, go to Open Food Facts so the app can look up the food (see <a href="#third-parties">Third parties</a>).</li>
 <li><strong>Purchase information</strong> goes to RevenueCat, so the app can check whether you have Scorebell Pro (see <a href="#purchases">Purchases</a>).</li>
+<li><strong>Usage analytics</strong> go to Amplitude, so I can improve the app (see <a href="#analytics">Analytics</a>).</li>
 </ul>
 <p>Nothing else is sent anywhere by Scorebell.</p>
 
@@ -44,23 +45,34 @@
 <li>Scores, plans and nutrition targets are estimates calculated on your iPhone. They are training aids, not judgments by a real referee, coach, doctor or dietitian.</li>
 </ul>
 
+<h2 id="analytics">Analytics</h2>
+<p>Scorebell uses <a href="https://amplitude.com/privacy">Amplitude</a>, a product analytics service, to understand how the app is used: where people stop during setup, which features they open and which plans they choose. Amplitude receives:</p>
+<ul>
+<li><strong>Your setup answers</strong>: experience level, goal, what gets you hit, stance, what has held you back, where you train, sex, age, measurement units, training days per week and whether you turned reminders on.</li>
+<li><strong>How you use the app</strong>: screens you open; workouts, rounds, fights, runs and logs you start, finish or leave, with their length and results (for example punch counts, round grades, distance and duration); settings you change.</li>
+<li><strong>Subscription steps</strong>: when the paywall is shown, which plan you pick, and whether a purchase, trial or restore succeeded, was cancelled or failed.</li>
+<li><strong>Technical details</strong>: an anonymous app user ID generated on your iPhone (the same one RevenueCat uses), the identifier iOS gives apps from one developer (IDFV), app version, device model, iOS version, language, and your IP address, from which Amplitude estimates an approximate location (country, region, city).</li>
+</ul>
+<p>Analytics never include your name, height, weight, food, the barcodes you scan, your run routes, photos, camera video, body-position data, audio or what you say. The data is linked to the anonymous IDs above, not to your name or contact details. It is stored by Amplitude in the United States, used only to improve Scorebell, and not used for advertising or tracking.</p>
+
 <h2 id="purchases">Purchases</h2>
-<p>Scorebell Pro is sold through the App Store. Apple handles payment; I never see your payment details, name or email. To check whether your subscription is active, the app uses <a href="https://www.revenuecat.com/privacy">RevenueCat</a>, which receives an anonymous app user ID generated on your iPhone and your App Store purchase history for Scorebell. This information is not linked to your identity, and it is not used for advertising or tracking.</p>
+<p>Scorebell Pro is sold through the App Store. Apple handles payment; I never see your payment details, name or email. To check whether your subscription is active, the app uses <a href="https://www.revenuecat.com/privacy">RevenueCat</a>, which receives an anonymous app user ID generated on your iPhone and your App Store purchase history for Scorebell. RevenueCat also passes subscription events (trial started, renewed, cancelled, refunded) to Amplitude under the same anonymous ID, so I can see which plans people choose. This information is not linked to your name or contact details, and it is not used for advertising or tracking.</p>
 
 <h2 id="third-parties">Third parties</h2>
 <ul>
 <li><strong>Apple</strong>: App Store, payments, and the system features the app uses on your iPhone. See <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
 <li><strong>RevenueCat</strong>: subscription status, as described above. See <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</li>
+<li><strong>Amplitude</strong>: usage analytics, as described above. See <a href="https://amplitude.com/privacy">Amplitude's privacy notice</a>.</li>
 <li><strong>Open Food Facts</strong>: food lookup. Only the barcode number is sent, with no identifier or profile data. See the <a href="https://world.openfoodfacts.org/privacy">Open Food Facts privacy policy</a>.</li>
 </ul>
-<p>Scorebell contains no analytics, advertising, crash-reporting or tracking SDKs, does not use the advertising identifier (IDFA), and does not track you across other companies' apps or websites.</p>
+<p>Apart from Amplitude for analytics, Scorebell contains no advertising, crash-reporting or tracking SDKs, does not use the advertising identifier (IDFA), and does not track you across other companies' apps or websites.</p>
 
 <h2 id="rights">Your rights and choices</h2>
 <ul>
-<li><strong>Your data is on your device.</strong> Because I do not hold your training data, there is nothing on a Scorebell server to access, correct or export.</li>
+<li><strong>Your data is on your device.</strong> Because I do not hold your training data, there is nothing on a Scorebell server to access, correct or export. Analytics held by Amplitude are tied to an anonymous ID; if you want them deleted, email me and I will delete the data for your device. Deleting and reinstalling the app starts a new anonymous ID.</li>
 <li><strong>Delete it.</strong> Open You &rarr; Settings &rarr; Delete my data. This erases everything the app has stored on your iPhone and returns the app to the start. Deleting the app also removes its data.</li>
 <li><strong>Permissions.</strong> You can turn camera, microphone, speech recognition, location, photos and notifications on or off at any time in iOS Settings &rarr; Scorebell. Features that need a permission stop working without it; the rest of the app keeps working.</li>
-<li><strong>Questions or requests</strong> about data held by RevenueCat, or anything else in this policy: email <a href="mailto:bratkevychv@proton.me">bratkevychv@proton.me</a>.</li>
+<li><strong>Questions or requests</strong> about data held by RevenueCat or Amplitude, or anything else in this policy: email <a href="mailto:bratkevychv@proton.me">bratkevychv@proton.me</a>.</li>
 </ul>
 
 <h2 id="children">Children</h2>
